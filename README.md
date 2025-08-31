@@ -49,8 +49,8 @@ Contributions are welcome! Please fork the repository and submit a pull request.
 
 ## License
 
-This project is licensed under the MIT License. See the LICENSE file for details.
+This project is licensed under the GNU General Public License v3.0. See the LICENSE file for details.
 
 ## Contact
 
-For any questions or suggestions, please contact <email@debmishra.me>.
+For any questions or suggestions, please contact <infra@daedal.org>.
